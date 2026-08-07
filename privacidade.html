@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>falei. — Política de Privacidade</title>
+<style>
+  :root { --plane:#F2F4F1; --surface:#FBFBF9; --ink:#14201B; --ink2:#57635D;
+          --muted:#8A948E; --line:#E2E6E1; --brand:#136B4E; --amber:#D97919; }
+  @media (prefers-color-scheme: dark) {
+    :root { --plane:#0C0F0E; --surface:#161B19; --ink:#EFF3F0; --ink2:#A8B2AC;
+            --muted:#77827C; --line:#242B28; --brand:#2E9B74; --amber:#E8912F; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--plane); color:var(--ink);
+         font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+         line-height:1.6; }
+  .wrap { max-width:720px; margin:0 auto; padding:32px 20px 80px; }
+  .brand { font-size:26px; font-weight:800; letter-spacing:-0.4px; }
+  .brand span { color:var(--amber); }
+  h1 { font-size:22px; margin:28px 0 6px; letter-spacing:-0.3px; }
+  h2 { font-size:16px; margin:28px 0 8px; }
+  p, li { color:var(--ink2); font-size:15px; }
+  strong { color:var(--ink); }
+  .date { color:var(--muted); font-size:13px; }
+  .card { background:var(--surface); border:1px solid var(--line);
+          border-radius:14px; padding:16px 18px; margin:18px 0; }
+  .card h2 { margin-top:0; }
+  table { width:100%; border-collapse:collapse; margin:10px 0; font-size:14px; }
+  th, td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--line);
+           color:var(--ink2); vertical-align:top; }
+  th { color:var(--ink); font-weight:700; }
+  a { color:var(--brand); }
+  hr { border:0; border-top:1px solid var(--line); margin:44px 0; }
+  .lang { font-size:13px; color:var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">falei<span>.</span></div>
+  <p class="lang"><a href="#en">English version below</a></p>
+
+  <h1>Política de Privacidade</h1>
+  <p class="date">Vigente desde 7 de agosto de 2026.</p>
+
+  <div class="card">
+    <h2>Em uma frase</h2>
+    <p><strong>Seus gastos ficam no seu celular.</strong> O falei não tem conta,
+    não pede login, não se conecta ao seu banco e não envia seus lançamentos
+    para nenhum servidor nosso — nós nem temos servidor. O que sai do aparelho
+    é apenas o que o serviço de anúncios do Google precisa para exibir os
+    anúncios que mantêm o app gratuito.</p>
+  </div>
+
+  <h2>1. Quem é o responsável</h2>
+  <p>O falei é desenvolvido e mantido por <strong>Elias Ferreira Gomes</strong>
+  (pessoa física), no Brasil. Contato para qualquer assunto de privacidade,
+  incluindo os direitos previstos na LGPD:
+  <a href="mailto:contato@falei.app">contato@falei.app</a>.</p>
+
+  <h2>2. O que fica só no seu aparelho</h2>
+  <p>Tudo que você registra é gravado em um banco de dados local, dentro da área
+  privada do app:</p>
+  <ul>
+    <li>valores, datas, categorias, meio de pagamento e observações dos gastos;</li>
+    <li>orçamentos, metas e o histórico da sua sequência de dias;</li>
+    <li>apelidos que o app aprende quando você corrige uma categoria por voz;</li>
+    <li>o horário do lembrete diário.</li>
+  </ul>
+  <p><strong>Nada disso é enviado para nós.</strong> Se você usar o backup
+  automático do Android, uma cópia vai para o <em>seu</em> Google Drive, sob a
+  sua conta Google — nós não temos acesso a ela. Se você exportar CSV ou o
+  arquivo de backup, o destino é escolhido por você.</p>
+
+  <h2>3. Anúncios (o que realmente sai do aparelho)</h2>
+  <p>O app é gratuito e se mantém com anúncios do <strong>Google AdMob</strong>.
+  Para exibi-los, o SDK do Google coleta e compartilha com o Google:</p>
+  <table>
+    <tr><th>Dado</th><th>Para quê</th></tr>
+    <tr><td>Endereço IP</td><td>Entregar o anúncio e estimar a região aproximada (país/cidade)</td></tr>
+    <tr><td>Identificador de publicidade do aparelho</td><td>Limitar repetição e medir anúncios</td></tr>
+    <tr><td>Interações com o anúncio</td><td>Saber que o anúncio foi exibido ou tocado</td></tr>
+    <tr><td>Informações de diagnóstico</td><td>Desempenho do app e do SDK</td></tr>
+  </table>
+  <p>Esses dados são tratados pelo Google conforme a
+  <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política
+  de Privacidade do Google</a>. O falei <strong>não</strong> envia para o Google
+  o conteúdo dos seus gastos — nem valores, nem categorias, nem observações.</p>
+  <p>Onde a lei exige, mostramos um pedido de consentimento antes de qualquer
+  anúncio personalizado, e você pode <strong>rever essa escolha a qualquer
+  momento</strong> em <em>Ajustes → Privacidade e anúncios</em>. Você também
+  pode redefinir ou excluir o identificador de publicidade nas configurações do
+  Android, a qualquer momento.</p>
+  <p>Nunca há anúncio durante o registro de um gasto. Não existe recurso pago
+  nem funcionalidade bloqueada atrás de anúncio.</p>
+
+  <h2>4. Microfone e voz</h2>
+  <p>O microfone só é ligado quando você toca no botão de voz, e apenas durante
+  a gravação. O falei <strong>não grava, não guarda e não envia áudio</strong>.
+  O que fazemos é entregar o áudio ao serviço de reconhecimento de fala do
+  próprio aparelho — o mesmo que o teclado do Android usa.</p>
+  <p><strong>Aviso honesto:</strong> dependendo do seu aparelho e das suas
+  configurações do Google, esse reconhecimento pode acontecer inteiramente no
+  celular ou passar pelos servidores do Google. Isso não é escolha do falei; é
+  o serviço de fala do sistema. O texto reconhecido volta para o app, é
+  interpretado localmente e vira o lançamento — que fica no seu aparelho.</p>
+
+  <h2>5. De onde veio a instalação</h2>
+  <p>Quando o app é instalado pela Google Play, o Android informa ao app qual
+  campanha originou a instalação (parâmetros do tipo <em>utm_source</em>). O
+  falei lê essa informação uma única vez e a guarda <strong>localmente</strong>,
+  para entender quais divulgações funcionam. Ela não sai do aparelho.</p>
+
+  <h2>6. Notificações</h2>
+  <p>Se você ativar o lembrete diário, o app agenda a notificação no próprio
+  aparelho, no horário que você escolheu. Nenhum serviço externo participa
+  disso e você pode desligar quando quiser em <em>Ajustes</em>.</p>
+
+  <h2>7. Crianças</h2>
+  <p>O falei não é direcionado a menores de 13 anos e não coleta
+  intencionalmente dados dessa faixa etária.</p>
+
+  <h2>8. Seus direitos (LGPD)</h2>
+  <p>Como não temos conta nem servidor, os seus dados de uso estão
+  literalmente com você: para apagar tudo, basta desinstalar o app (ou usar a
+  restauração de backup para substituir os dados). Sobre os dados tratados pelo
+  Google para anúncios, você pode exercer seus direitos de acesso, correção,
+  eliminação, portabilidade e oposição falando conosco pelo e-mail acima — e
+  também diretamente com o Google, controlador desses dados.</p>
+
+  <h2>9. Mudanças</h2>
+  <p>Se esta política mudar, a data no topo muda junto e a versão nova fica
+  nesta mesma página. Alterações relevantes serão avisadas dentro do app.</p>
+
+  <hr>
+
+  <h1 id="en">Privacy Policy (English)</h1>
+  <p class="date">Effective August 7, 2026.</p>
+
+  <div class="card">
+    <h2>In one sentence</h2>
+    <p><strong>Your expenses stay on your phone.</strong> falei has no account,
+    no login, no bank connection, and never sends your entries to a server of
+    ours — we don't run one. What leaves the device is only what Google's ad
+    service needs to show the ads that keep the app free.</p>
+  </div>
+
+  <h2>1. Who is responsible</h2>
+  <p>falei is developed and maintained by <strong>Elias Ferreira Gomes</strong>
+  (individual), in Brazil. For any privacy matter, including data subject
+  rights: <a href="mailto:contato@falei.app">contato@falei.app</a>.</p>
+
+  <h2>2. What stays on your device only</h2>
+  <p>Everything you log is stored in a local database inside the app's private
+  storage: amounts, dates, categories, payment method and notes; budgets, goals
+  and your streak; nicknames learned when you correct a voice category; and your
+  reminder time. <strong>None of it is sent to us.</strong> Android's automatic
+  backup may copy it to <em>your</em> Google Drive, under your account — we have
+  no access to it.</p>
+
+  <h2>3. Ads (what actually leaves the device)</h2>
+  <p>The app is free and supported by <strong>Google AdMob</strong>. To serve
+  ads, Google's SDK collects and shares with Google: your IP address (ad
+  delivery and approximate region), the device advertising identifier, ad
+  interactions, and diagnostic information. This is handled under
+  <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's
+  Privacy Policy</a>. falei never sends your expense content to Google.</p>
+  <p>Where required by law we show a consent request before personalized ads,
+  and you can review that choice at any time in <em>Settings → Privacy and
+  ads</em>. Ads never appear while you are logging an expense, and no feature is
+  locked behind an ad.</p>
+
+  <h2>4. Microphone and voice</h2>
+  <p>The microphone is only on while you hold a voice session, and falei
+  <strong>never records, stores or uploads audio</strong>. Audio is handed to
+  your device's speech recognition service — the same one the Android keyboard
+  uses. Depending on your device and Google settings, that recognition may run
+  entirely on the phone or go through Google's servers; that is the system
+  service's behavior, not ours. The recognized text is processed locally.</p>
+
+  <h2>5. Install attribution</h2>
+  <p>When installed from Google Play, Android tells the app which campaign led
+  to the install (<em>utm_*</em> parameters). falei reads it once and keeps it
+  <strong>locally</strong>. It never leaves the device.</p>
+
+  <h2>6. Notifications, children, your rights</h2>
+  <p>Daily reminders are scheduled on-device and can be turned off in Settings.
+  falei is not directed to children under 13. Since there is no account and no
+  server, deleting your data means uninstalling the app; for ad-related data,
+  contact us at the address above or Google directly.</p>
+</div>
+</body>
+</html>

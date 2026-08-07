@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>falei. — anote gastos falando</title>
+<meta name="description" content="Anote seus gastos em segundos — falando, se quiser. Grátis, sem cadastro, seus dados só no seu aparelho.">
+<style>
+  :root{--ink:#14201B;--sub:#57635D;--brand:#136B4E;--amber:#D97919;--bg:#FBFBF9}
+  @media (prefers-color-scheme: dark){:root{--ink:#EFF3F0;--sub:#A8B2AC;--brand:#2E9B74;--amber:#E8912F;--bg:#0C0F0E}}
+  *{margin:0;box-sizing:border-box}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);
+    min-height:100svh;display:grid;place-items:center;padding:24px;-webkit-font-smoothing:antialiased}
+  main{max-width:34rem;text-align:center}
+  .mic{width:84px;height:84px;border-radius:50%;background:var(--amber);display:grid;place-items:center;margin:0 auto 28px}
+  .mic svg{width:38px;height:38px;stroke:#fff}
+  h1{font-size:clamp(2.2rem,8vw,3.2rem);letter-spacing:-.02em}
+  h1 .dot{color:var(--amber)}
+  .tag{margin-top:14px;font-size:1.15rem;line-height:1.5;color:var(--sub)}
+  .tag b{color:var(--ink)}
+  .soon{display:inline-block;margin-top:30px;padding:12px 22px;border-radius:999px;background:var(--brand);color:#fff;font-weight:700}
+  footer{margin-top:44px;font-size:.85rem;color:var(--sub)}
+  footer a{color:var(--brand)}
+</style>
+</head>
+<body>
+<main>
+  <div class="mic" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round">
+      <rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>
+    </svg>
+  </div>
+  <h1>falei<span class="dot">.</span></h1>
+  <p class="tag">Diga <b>“mercado 45”</b> — pronto, gasto anotado.<br>
+  Grátis, sem cadastro, seus dados só no seu aparelho.</p>
+  <span class="soon">Em breve no Google Play</span>
+  <footer><a href="privacidade.html">Política de privacidade</a> · contato@falei.app</footer>
+</main>
+</body>
+</html>
