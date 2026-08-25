@@ -18,7 +18,10 @@
   h1 .dot{color:var(--amber)}
   .tag{margin-top:14px;font-size:1.15rem;line-height:1.5;color:var(--sub)}
   .tag b{color:var(--ink)}
-  .soon{display:inline-block;margin-top:30px;padding:12px 22px;border-radius:999px;background:var(--brand);color:#fff;font-weight:700}
+  .store{display:inline-flex;align-items:center;gap:10px;margin-top:30px;padding:14px 26px;border-radius:999px;
+    background:var(--brand);color:#fff;font-weight:700;font-size:1.05rem;text-decoration:none}
+  .store:hover{filter:brightness(1.08)}
+  .store svg{width:22px;height:22px;fill:#fff}
   footer{margin-top:44px;font-size:.85rem;color:var(--sub)}
   footer a{color:var(--brand)}
 </style>
@@ -33,7 +36,12 @@
   <h1>falei<span class="dot">.</span></h1>
   <p class="tag">Diga <b>“mercado 45”</b> — pronto, gasto anotado.<br>
   Grátis, sem cadastro, seus dados só no seu aparelho.</p>
-  <span class="soon">Em breve no Google Play</span>
+  <!-- utm na CAMPANHA (a Play Console quebra por source+campaign); o app
+       grava o referrer localmente p/ diagnóstico. Só [a-z0-9-]. -->
+  <a class="store" href="https://play.google.com/store/apps/details?id=app.falei.gastos&referrer=utm_source%3Dsite%26utm_campaign%3Dlanding" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 1.8c-.4.2-.6.6-.6 1.1v18.2c0 .5.2.9.6 1.1l10-10.2L3.6 1.8zm12.3 8.5L6.1 1.5l11.5 6.6-1.7 2.2zm3.8 2.2c.5-.4.5-1.4 0-1.8l-2.4-1.4-2 2.3 2 2.3 2.4-1.4zM6.1 22.5l9.8-8.8 1.7 2.2-11.5 6.6z"/></svg>
+    Baixar no Google Play
+  </a>
   <footer><a href="privacidade.html">Política de privacidade</a> · contato@falei.app</footer>
 </main>
 </body>
